@@ -1,0 +1,49 @@
+{
+  "name": "pulsechain-kit",
+  "version": "0.1.0",
+  "description": "PulseChain chain settings, a curated token list, PulseX contract addresses and small helpers for viem and ethers. Zero runtime dependencies, no API keys, community RPC fallbacks.",
+  "keywords": ["pulsechain", "pls", "pulsex", "hex", "plsx", "prc20", "viem", "ethers", "web3", "token-list", "chain-config", "evm"],
+  "license": "MIT",
+  "author": "hexmillionaire",
+  "repository": { "type": "git", "url": "git+https://github.com/hexmillionaire/pulsechain-kit.git" },
+  "homepage": "https://github.com/hexmillionaire/pulsechain-kit#readme",
+  "bugs": "https://github.com/hexmillionaire/pulsechain-kit/issues",
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist", "tokenlist.json"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./viem": {
+      "import": { "types": "./dist/viem.d.ts", "default": "./dist/viem.js" },
+      "require": { "types": "./dist/viem.d.cts", "default": "./dist/viem.cjs" }
+    },
+    "./ethers": {
+      "import": { "types": "./dist/ethers.d.ts", "default": "./dist/ethers.js" },
+      "require": { "types": "./dist/ethers.d.cts", "default": "./dist/ethers.cjs" }
+    },
+    "./tokenlist.json": "./tokenlist.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsup && node scripts/build-tokenlist.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": { "viem": ">=2.0.0", "ethers": ">=6.0.0" },
+  "peerDependenciesMeta": { "viem": { "optional": true }, "ethers": { "optional": true } },
+  "devDependencies": {
+    "ethers": "^6.17.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "viem": "^2.57.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": { "node": ">=18" }
+}
