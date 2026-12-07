@@ -1,6 +1,6 @@
 {
   "name": "pulsechain-kit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "PulseChain chain settings, a curated token list, PulseX contract addresses and small helpers for viem and ethers. Zero runtime dependencies, no API keys, community RPC fallbacks.",
   "keywords": ["pulsechain", "pls", "pulsex", "hex", "plsx", "prc20", "viem", "ethers", "web3", "token-list", "chain-config", "evm"],
   "license": "MIT",
