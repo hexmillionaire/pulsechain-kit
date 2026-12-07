@@ -1,5 +1,9 @@
 # pulsechain-kit
 
+[![npm version](https://img.shields.io/npm/v/pulsechain-kit.svg)](https://www.npmjs.com/package/pulsechain-kit)
+[![npm downloads](https://img.shields.io/npm/dm/pulsechain-kit.svg)](https://www.npmjs.com/package/pulsechain-kit)
+[![license](https://img.shields.io/npm/l/pulsechain-kit.svg)](./LICENSE)
+
 Chain settings, a hand-checked token list, PulseX addresses and a few small helpers for building on **PulseChain** with [viem](https://viem.sh) or [ethers](https://docs.ethers.org).
 
 - **Zero runtime dependencies.** viem and ethers are optional peers; import only the entry you use.
