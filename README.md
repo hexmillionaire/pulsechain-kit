@@ -63,7 +63,7 @@ explorer.address('0x…') // https://otter.pulsechain.com/address/0x…
 | Export | What it is |
 |---|---|
 | `pulsechain`, `pulsechainTestnetV4` | Chain definitions (369 and 943): RPCs, WebSockets, explorers, Multicall3, ENS registry |
-| `PULSECHAIN_RPC_URLS` | Public keyless RPCs: official, PublicNode, G4MM4 |
+| `PULSECHAIN_RPC_URLS` | Public keyless RPCs: official and PublicNode |
 | `isPulseChain(id)`, `getChain(id)` | Accept a number, bigint, `'369'` or `'0x171'` |
 | `tokens`, `WPLS`, `PLSX`, `INC`, `HEX`, `eHEX`, `DAI`, … | 16 core tokens with `decimals` and `origin` |
 | `getToken('ehex')`, `getTokenByAddress()`, `tokensByOrigin()` | Lookups |

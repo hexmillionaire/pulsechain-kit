@@ -6,7 +6,7 @@ describe('ethers provider', () => {
   it('is a FallbackProvider over the public RPCs by default', async () => {
     const p = createPulseProvider()
     expect(p).toBeInstanceOf(FallbackProvider)
-    expect((p as FallbackProvider).providerConfigs.length).toBe(3)
+    expect((p as FallbackProvider).providerConfigs.length).toBe(2)
     p.destroy()
   })
   it('is a plain JsonRpcProvider with a static network for a single URL', async () => {

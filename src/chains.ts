@@ -8,7 +8,6 @@
 export const PULSECHAIN_RPC_URLS = [
   'https://rpc.pulsechain.com',
   'https://pulsechain-rpc.publicnode.com',
-  'https://rpc-pulsechain.g4mm4.io',
 ] as const
 
 export const PULSECHAIN_WS_URLS = [
@@ -19,7 +18,6 @@ export const PULSECHAIN_WS_URLS = [
 export const PULSECHAIN_TESTNET_V4_RPC_URLS = [
   'https://rpc.v4.testnet.pulsechain.com',
   'https://pulsechain-testnet-rpc.publicnode.com',
-  'https://rpc-testnet-pulsechain.g4mm4.io',
 ] as const
 
 export const PULSECHAIN_TESTNET_V4_WS_URLS = [
